@@ -26,7 +26,6 @@ monitorizacion/
 │   └── 2.md      ← Memoria, espacio y disco
 ├── img/          ← capturas, nombradas X-Y.png
 │                    (X = documento, Y = orden dentro del documento)
-├── top.info      ← salida de top en modo batch (ejercicio del tema 1)
 └── LICENSE
 ```
 
