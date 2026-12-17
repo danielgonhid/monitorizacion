@@ -3,7 +3,7 @@
 Apuntes y prácticas de monitorización del sistema para la asignatura **Herramientas DevOps** (2º ASIR).
 
 Todas las pruebas están hechas en Ubuntu, en los equipos del aula.
-Las de los apartados 2.3, 3 y 4 son la excepción: están hechas en un [laboratorio Ubuntu con Docker](docs/0.md#02-entorno-de-las-pruebas).
+Las de los apartados 2.3, 3 y 4, el ejercicio de `top` y `atop` son la excepción: están hechas en un [laboratorio Ubuntu con Docker](docs/0.md#02-entorno-de-las-pruebas).
 
 ---
 
